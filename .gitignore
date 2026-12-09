@@ -1,0 +1,23 @@
+# macOS
+.DS_Store
+
+# TouchDesigner autosaves and backups
+touchdesigner/Backup/
+*.toe.bak
+CrashAutoSave*.toe
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Large source and media files (keep originals outside Git)
+*.mov
+*.mp4
+*.wav
+*.aif
+*.psd
+*.procreate
+*.clip
+*.aep
+*.prproj
