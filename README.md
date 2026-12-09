@@ -6,6 +6,8 @@ Lusona is an interactive sand installation about sona, the sand drawings of the 
 
 Devine passion project by Rafaela Henriques, Howest, 2026–2027.
 
+Process blog: https://rafaelahenriques.github.io/lusona-blog/ (repository: `lusona-blog`)
+
 ## The story: The path to God
 
 One day, the Sun visited God, who gave it a chicken and asked it to return the next morning. At dawn, the chicken crowed, waking the Sun. God rewarded the Sun with eternal life, allowing it to return every day.
